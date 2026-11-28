@@ -16,6 +16,26 @@ panel_app.py ──► adsb.lol (ODbL)      live positions
 
 ---
 
+## Tilt the Lapis to explore the aircraft
+
+On the **MODEL** page, physically tilting your Lapis changes the aircraft's
+view in real time:
+
+- **Tilt left/right** to rotate the aircraft horizontally.
+- **Tilt forward/back** to change the viewing elevation.
+- **Hold the device level** to begin a gentle return to the default view and 1× zoom.
+- Use the **Up/Down buttons** to zoom; tilting controls rotation, not zoom.
+
+Swipe right from **DETAIL** to reach MODEL. Tilt controls rotation speed rather
+than mapping the device's angle directly to the model's angle, and movement is
+bounded so the aircraft stays easy to inspect. Hidden views do not keep rotating.
+
+![Flight App MODEL view rotating through different aircraft viewing angles](docs/media/flight-app-model-tilt.gif)
+
+*10-second demonstration from the actual model renderer, using scripted
+viewing angles and illustrative flight data. This is not a physical recording
+of a hand tilting the device. The GIF is enlarged from the 400×240 panel layout.*
+
 ## Screens
 
 The panel uses named PATH / TRAFFIC / LIST / DETAIL / MODEL badges, with a five-stop
