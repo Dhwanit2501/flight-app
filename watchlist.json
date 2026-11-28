@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "background_monitoring": false,
+  "lapis_notifications": false,
+  "cooldown_seconds": 900,
+  "rules": [
+    {"name": "A380", "types": ["A388"], "radius_nm": 50},
+    {"name": "747", "types": ["B744", "B748"], "radius_nm": 50}
+  ]
+}

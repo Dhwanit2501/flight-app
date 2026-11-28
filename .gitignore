@@ -1,0 +1,23 @@
+# Local runtime state, secrets, sockets, caches and build outputs
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.swp
+*.bak
+*.blend1
+.env
+.env.*
+watch-runtime/
+state.json
+last_scan.json
+routes.json
+airframes.json
+photos/
+tiles/
+render-review/
+model-development/backup-*/
+model-development/*/interactive-*.mesh
+model-development/c550/private-review.png
+.outputs/
+.uploads/

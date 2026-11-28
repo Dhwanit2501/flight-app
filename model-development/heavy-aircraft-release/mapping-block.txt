@@ -1,0 +1,6 @@
+    if code == "B744":
+        return "b744", "747-400  3D"
+    if code in {"B741", "B742", "B743", "B748", "B74S", "B74R"}:
+        return "b744", f"{code} / B744 REF"
+    if code == "A388":
+        return "a388", "A380-800  3D"

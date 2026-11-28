@@ -1,0 +1,8 @@
+    if code == "P28A":
+        return "pa28", "PA28-161 REF"
+    if code == "R44":
+        return "r44", "R44  3D"
+    if code == "C550":
+        return "c550", "CITATION II  3D"
+    if code == "DHC6":
+        return "dhc6", "DHC6-300 REF"

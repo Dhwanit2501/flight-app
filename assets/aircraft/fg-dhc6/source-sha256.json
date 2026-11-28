@@ -1,0 +1,11 @@
+{
+  "Models/DHC6.xml": "f99caf4aae7551ee750ac1b29ac81fe5ef510f9cbf261284dfda2225ee558a2e",
+  "Models/dhc-6.ac": "ae186f3cbe249e201e21616b2b0195236120f571e283f6a7d3296059a2cc27fa",
+  "Models/wheels.ac": "86c8bf0c9d950b2f431067eca45078158f1da5a6c87e726d2f10c4df4f3d50a6",
+  "Models/wheels.xml": "9c7b7bf080bc260f552915b554b3459302c569b6648c24d928902161c976c3b4",
+  "dhc6-base.xml": "afce3a0896a20a34f477ddfafeff05ace22fb2bdacd2d97d84811ebff2bc3180",
+  "dhc6-set.xml": "d2dc9613fab0848d77895a23cd3758796f8c52579f6c88ccfcfacab857ef876b",
+  "docs/COPYING": "b15f41248f0957edfd2d91202ee810a6ef2d92c0256d330585d806677306a706",
+  "docs/README.txt": "a3cc269c27361409b3590e3bb207b35f9c59237afc74cd0a1dca9f4309412953",
+  "gui/dialogs/about.xml": "777fed19d517213409974e4df40b3fb655c6920516f2012fb2b26b6dc4ad28e1"
+}

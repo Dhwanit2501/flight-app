@@ -1,0 +1,46 @@
+{
+  "AUTHORS": {
+    "upstream": "AUTHORS",
+    "sha256": "74acf9d899d711a2b3906c10e6e9ca593af6a041f9d2f60f60c43c3e7905fe60"
+  },
+  "COPYING": {
+    "upstream": "COPYING",
+    "sha256": "11c4a8b414a534365f02da7dad9dc3e471d35b15ed31df9d4006fb2a144c4443"
+  },
+  "source/Citation-II-common.xml": {
+    "upstream": "Citation-II-common.xml",
+    "sha256": "cfb35879be766b3cf6e808d48c6511dc48073d522b925f42b32006500c0364e5"
+  },
+  "source/Citation-II-jsbsim-set.xml": {
+    "upstream": "Citation-II-jsbsim-set.xml",
+    "sha256": "7ce0c7a6ea3f18afb9609f442a7602ee8e5980e95d8d024386941433cb1ee4d5"
+  },
+  "source/Models/Citation-II.ac": {
+    "upstream": "Models/Citation-II.ac",
+    "sha256": "c5d0cc81faca3c47a51f9d283c0bcfaac065d6c8b1a08b4b7c10a8d6c30cbc95"
+  },
+  "source/Models/Citation-II.blend": {
+    "upstream": "Models/Citation-II.blend",
+    "sha256": "c3393a0d86ce2b2550f185e3bf859cfef27918318b02dfff35511668a2c969ed"
+  },
+  "source/Models/Citation-II.xml": {
+    "upstream": "Models/Citation-II.xml",
+    "sha256": "b34126ee4708ef8e9f0ffcd22dda4ee768c2055999d1803df0930ec5a2d0514b"
+  },
+  "source/Models/Liveries/Lv2.png": {
+    "upstream": "Models/Liveries/Lv2.png",
+    "sha256": "10113580f8ee4d24dab5fb227151293a9340ad0f40fc9d8ebf3a97040aea2cbc"
+  },
+  "source/Models/carpet.png": {
+    "upstream": "Models/carpet.png",
+    "sha256": "d16398c7f81c104a8830d87bc8a463eb0df2d2fdb22b9c60582e5ebc5aa016d0"
+  },
+  "source/Models/lights.png": {
+    "upstream": "Models/lights.png",
+    "sha256": "4728bd47f394c7e1e402c032dc0d84cb0b6711c302a61ea927fb1cfb8233b9bc"
+  },
+  "source/Models/wheel.png": {
+    "upstream": "Models/wheel.png",
+    "sha256": "9568f57fd8eeed93db8f2a2d6d27595773c05630571a14015466fc6830e2a9f1"
+  }
+}

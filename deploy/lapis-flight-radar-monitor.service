@@ -1,0 +1,19 @@
+[Unit]
+Description=Flight App external monitor output (TYPEC#1, user service)
+# The monitor is an output of the app, not an independent thing: starting the
+# app brings this up, and stopping or restarting the app propagates here.
+After=lapis-flight-radar.service
+PartOf=lapis-flight-radar.service
+
+[Service]
+Type=simple
+WorkingDirectory=__APPDIR__
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+# Same %t socket the app publishes to.
+ExecStart=/bin/bash -lc 'PILLOW="$(find /nix/store -maxdepth 1 -type d -name "*-python3.13-pillow-*" -print -quit)/lib/python3.13/site-packages"; test -d "$PILLOW/PIL" || { echo "Pillow not found in /nix/store" >&2; exit 1; }; export PYTHONPATH="$PILLOW"; exec /usr/bin/python3 monitor_sink.py --socket %t/flightradar-monitor.sock'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
