@@ -60,16 +60,22 @@ View a summary of observed traffic.
 
 ![Flight App STATS preview](docs/media/flight-app-stats-screen.png)
 
-## Tilt controls
+## How to tilt your Lapis
 
 On the MODEL page:
 
-- Tilt left/right to rotate horizontally.
-- Tilt forward/back to change the viewing elevation.
-- Level the Lapis to gently return to the default view and 1× zoom.
+- Tilt your Lapis left/right to rotate the aircraft horizontally.
+- Tilt your Lapis forward/back to change the viewing elevation.
+- Hold your Lapis level to gently return to the default view and 1× zoom.
 - Press Up/Down to zoom from 0.75× to 2×.
 
 Tilt controls rotation speed, not an exact viewing angle. Rotation is bounded and stops when the view is hidden.
+
+![Animated guide showing how to tilt your Lapis](docs/media/how-to-tilt-lapis.gif)
+
+*Simplified device illustration showing the physical movements, not a hardware-accurate recording.*
+
+### Aircraft view demo
 
 ![Flight App model rotation demo](docs/media/flight-app-model-tilt.gif)
 
