@@ -1,7 +1,7 @@
 # Flight App — Lapis built-in display
 
 A live, interactive flight tracker for the Lapis device's own 400×240 display.
-Five screens, driven entirely by the hardware you already have. No web
+Six screens, driven entirely by the hardware you already have. No web
 server, no browser, no dashboard.
 
 ```
@@ -38,7 +38,10 @@ of a hand tilting the device. The GIF is enlarged from the 400×240 panel layout
 
 ## Screens
 
-The panel uses named PATH / TRAFFIC / LIST / DETAIL / MODEL badges, with a five-stop
+*Images below are offline previews with illustrative flight data, enlarged from
+the 400×240 panel layout—not live captures.*
+
+The panel uses named PATH / TRAFFIC / LIST / DETAIL / MODEL / STATS badges, with a six-stop
 page indicator beneath the badge. A filled dot at the top right indicates a
 fresh feed; an outlined dot indicates older data. Map telemetry is divided into
 separate cells, and zoom / tilt hints sit above the scale bar. Physical Up/Down
@@ -52,6 +55,10 @@ schematic models labeled APPROX. The bottom 25 pixels remain reserved for the de
 
 For a reproducible offline visual review with sample traffic, run
 `python3 preview_ui.py /tmp/radar-ui.png` using the app's Python dependencies.
+
+### PATH
+
+![Flight App path screen — offline preview](docs/media/flight-app-path-screen.png)
 
 **PATH** — the screen you land on. It shows the selected flight's **entire route**
 over the chart: the great-circle path with the flown portion drawn solid and the
@@ -70,6 +77,10 @@ If the flight has no route on file (private, military, ferry, or a callsign
 adsbdb doesn't know), PATH falls back to a map of where the aircraft has actually
 been, drawn from its accumulated ground track.
 
+### TRAFFIC (map)
+
+![Flight App traffic screen — offline preview](docs/media/flight-app-traffic-screen.png)
+
 **MAP** — local traffic around the scope centre, with the selected contact
 reticle'd and tagged, and nearby airports labelled. This replaced a PPI radar
 scope: on a 400×240 mono panel the radar was cluttered and told you less than a
@@ -81,15 +92,27 @@ selection switches once per gesture. Return the device level to rearm and
 smoothly recenter on the selected aircraft. A neutral dead zone and activation
 delay ignore ordinary handling. Tilt selection is disabled on other pages.
 
+### LIST
+
+![Flight App list screen — offline preview](docs/media/flight-app-list-screen.png)
+
 **LIST** — full-screen traffic, nearest first, with an inverted selection bar,
 climb/descend trend arrows, column captions and a scrollbar.
 
 Ground traffic is excluded from every screen. A contact disappears as soon as
 its ADS-B altitude state reports `ground`.
 
+### DETAIL
+
+![Flight App detail screen — offline preview](docs/media/flight-app-detail-screen.png)
+
 **DETAIL** — one flight: origin → destination with a flown-progress bar, an
 aircraft photograph, live telemetry (altitude, speed, vertical rate, distance,
 bearing, squawk), and the airframe record. Missing photos fall back to a trail.
+
+### MODEL
+
+![Flight App model screen — offline preview](docs/media/flight-app-model-screen.png)
 
 **MODEL** — a dedicated large tilt-controlled aircraft view, reached by swiping right
 from DETAIL. Swipe left to return; swipe up/down to change aircraft.
@@ -177,6 +200,13 @@ clamping it. Side by side on real airframe photos the difference is the
 difference between a recognisable aircraft and noise.
 
 ---
+
+### STATS
+
+![Flight App stats screen — offline preview](docs/media/flight-app-stats-screen.png)
+
+The STATS page summarizes observed traffic. Counters in this preview are
+illustrative, not current live totals.
 
 ## Controls
 
