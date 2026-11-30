@@ -73,7 +73,7 @@ Tilt controls rotation speed, not an exact viewing angle. Rotation is bounded an
 
 ![Animated guide showing how to tilt your Lapis](docs/media/how-to-tilt-lapis.gif)
 
-*Simplified device illustration showing the physical movements, not a hardware-accurate recording.*
+*Animated using the official Lapis One product image from [Pamir.ai](https://www.pamir.ai/). Motion is illustrative, not live footage; the product image retains its original screen content. [Media credits](docs/media/MEDIA-CREDITS.md).*
 
 ### Aircraft view demo
 
